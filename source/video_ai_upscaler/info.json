@@ -4,7 +4,7 @@
         2
     ],
     "description": "Upscale videos using Dandere2x, Real-ESRGAN or Waifu2x. Supports Intel/AMD/NVIDIA GPUs.",
-    "icon": "https://raw.githubusercontent.com/Unmanic/plugin.video_ai_upscaler/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/video_ai_upscaler/icon.png",
     "id": "video_ai_upscaler",
     "name": "Video Upscaler (Dandere2x / Real-ESRGAN / Waifu2x)",
     "platform": [

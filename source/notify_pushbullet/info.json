@@ -4,7 +4,7 @@
         2
     ],
     "description": "Send a Pushbullet notification when a task is complete.",
-    "icon": "https://raw.githubusercontent.com/Unmanic/plugin.notify_pushbullet/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/notify_pushbullet/icon.png",
     "id": "notify_pushbullet",
     "name": "Notify Pushbullet",
     "platform": [

@@ -5,7 +5,7 @@
         2
     ],
     "description": "Trim X seconds from either the start or end of an audio or video file.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.video_trim/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/video_trim/icon.png",
     "id": "video_trim",
     "name": "Video Trim",
     "platform": [

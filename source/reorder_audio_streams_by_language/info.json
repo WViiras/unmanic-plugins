@@ -5,7 +5,7 @@
         2
     ],
     "description": "Manually specify language tag, or use \"original language\" from Radarr/Sonarr, for Unmanic to set as the default audio track.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.reorder_audio_streams_by_language/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/reorder_audio_streams_by_language/icon.png",
     "id": "reorder_audio_streams_by_language",
     "name": "Re-order audio streams by language",
     "platform": [

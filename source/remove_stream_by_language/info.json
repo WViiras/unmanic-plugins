@@ -5,7 +5,7 @@
         2
     ],
     "description": "Specify a list of audio/subtitle languages to remove from video files.",
-    "icon": "https://raw.githubusercontent.com/Unmanic/plugin.remove_stream_by_language/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/remove_stream_by_language/icon.png",
     "id": "remove_stream_by_language",
     "name": "Remove audio/subtitle streams by language",
     "platform": [

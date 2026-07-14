@@ -5,7 +5,7 @@
         2
     ],
     "description": "Removes all image streams (if any exist) from video streams.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.strip_image_streams/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/strip_image_streams/icon.png",
     "id": "strip_image_streams",
     "name": "Strip all image streams from file",
     "platform": [

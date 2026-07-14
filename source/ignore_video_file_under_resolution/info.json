@@ -4,7 +4,7 @@
         2
     ],
     "description": "Ignore files under the configured video resolution.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.ignore_video_file_under_resolution/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/ignore_video_file_under_resolution/icon.png",
     "id": "ignore_video_file_under_resolution",
     "name": "Ignore video files under resolution limit",
     "priorities": {

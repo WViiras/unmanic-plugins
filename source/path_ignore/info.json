@@ -5,7 +5,7 @@
         2
     ],
     "description": "Use regex to specify paths for Unmanic to ignore within your library.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.path_ignore/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/path_ignore/icon.png",
     "id": "path_ignore",
     "name": "Path Ignore",
     "platform": [

@@ -5,7 +5,7 @@
         2
     ],
     "description": "Convert any ASS subtitle streams in videos to subrip (SRT).",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.convert_subtitle_streams_ass_to_srt/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/convert_subtitle_streams_ass_to_srt/icon.png",
     "id": "convert_subtitle_streams_ass_to_srt",
     "name": "Convert any ASS subtitle streams in videos to SRT",
     "platform": [

@@ -4,7 +4,7 @@
         2
     ],
     "description": "Automatically rotate JPEG images based on their Exif header",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.auto_rotate_images/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/auto_rotate_images/icon.png",
     "id": "auto_rotate_images",
     "name": "Auto Rotate Images",
     "priorities": {

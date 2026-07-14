@@ -4,7 +4,7 @@
         2
     ],
     "description": "Notify Radarr on movie update to rescan modified file.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.notify_radarr/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/notify_radarr/icon.png",
     "id": "notify_radarr",
     "name": "Notify Radarr",
     "platform": [

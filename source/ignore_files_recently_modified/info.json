@@ -5,7 +5,7 @@
         2
     ],
     "description": "Ignore files recently modified on disk.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.ignore_files_recently_modified/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/ignore_files_recently_modified/icon.png",
     "id": "ignore_files_recently_modified",
     "name": "Ignore files recently modified",
     "platform": [

@@ -4,7 +4,7 @@
         2
     ],
     "description": "Configure a few tweaks to Unmanic's default behaviour.",
-    "icon": "https://raw.githubusercontent.com/Unmanic/plugin.modify_default_unmanic_file_movements/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/modify_default_unmanic_file_movements/icon.png",
     "id": "modify_default_unmanic_file_movements",
     "name": "Modify Unmanic's Default File Movements",
     "priorities": {

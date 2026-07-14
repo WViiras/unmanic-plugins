@@ -4,7 +4,7 @@
         2
     ],
     "description": "Send a Discord webhook notification when a worker starts and finishes processing a file.",
-    "icon": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/636e0a6a49cf127bf92de1e2_icon_clyde_blurple_RGB.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/discord_webhook/icon.png",
     "id": "discord_webhook",
     "name": "Discord Webhook",
     "platform": [

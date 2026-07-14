@@ -5,7 +5,7 @@
         2
     ],
     "description": "Specify a language tag for Unmanic to try and put as 1st subtitle track.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.reorder_subtitle_streams_by_language/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/reorder_subtitle_streams_by_language/icon.png",
     "id": "reorder_subtitle_streams_by_language",
     "name": "Re-order subtitle streams by language",
     "platform": [

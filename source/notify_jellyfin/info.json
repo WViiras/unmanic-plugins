@@ -5,7 +5,7 @@
         2
     ],
     "description": "Instructs Jellyfin to do a library scan",
-    "icon": "https://raw.githubusercontent.com/yajrendrag/unmanic-plugins/master/source/notify_jellyfin/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/notify_jellyfin/icon.png",
     "id": "notify_jellyfin",
     "name": "Notify Jellyfin",
     "platform": [

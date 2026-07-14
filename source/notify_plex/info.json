@@ -5,7 +5,7 @@
         2
     ],
     "description": "Notify Plex on completion of a task.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.notify_plex/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/notify_plex/icon.png",
     "id": "notify_plex",
     "name": "Notify Plex",
     "platform": [

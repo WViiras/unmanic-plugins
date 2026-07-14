@@ -4,7 +4,7 @@
         2
     ],
     "description": "Creates an extra stereo libfdk stereo audio stream from existing audio stream",
-    "icon": "https://raw.githubusercontent.com/Unmanic/plugin.encoder_audio_aac/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/add_extra_stereo_audio/icon.png",
     "id": "add_extra_stereo_audio",
     "name": "Add Extra Stereo Audio",
     "platform": [

@@ -5,7 +5,7 @@
         2
     ],
     "description": "Ignore video files under the configured size per hour per resolution.",
-    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/ignore_under_size/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/ignore_video_file_under_size/icon.png",
     "id": "ignore_video_file_under_size",
     "name": "Ignore video files under size",
     "platform": [

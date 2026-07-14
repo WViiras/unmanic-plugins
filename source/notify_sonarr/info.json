@@ -4,7 +4,7 @@
         2
     ],
     "description": "Notify Sonarr on series update to rescan modified file.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.notify_sonarr/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/notify_sonarr/icon.png",
     "id": "notify_sonarr",
     "name": "Notify Sonarr",
     "platform": [

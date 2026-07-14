@@ -86,6 +86,31 @@ find "${plugin_location}" \( -type d -or -type f \) | grep -vE '(\.git/|\.github
         cp -fv "${file}" "${dest_path}"
     fi
 done
+
+# Ensure an icon file exists locally, then rewrite the icon URL to always
+# point at this repo instead of the plugin's standalone source repo, which
+# may be stale, private, or no longer exist
+info_json="${repo_root_path}/source/${plugin_id}/info.json"
+icon_file="${repo_root_path}/source/${plugin_id}/icon.png"
+icon_url="https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/${plugin_id}/icon.png"
+
+old_icon_url=$(jq -r '.icon' "${info_json}")
+
+if [[ -z "${old_icon_url}" ]]; then
+    echo "SKIP - '${plugin_id}' has no icon URL set"
+elif [[ "${old_icon_url}" == "${icon_url}" ]]; then
+    echo "SKIP - '${plugin_id}' icon URL already points at this repo"
+else
+    echo "*** Downloading icon for '${plugin_id}' from ${old_icon_url}"
+    curl -fsSL -o "${icon_file}" "${old_icon_url}"
+    if [[ -f "${icon_file}" ]]; then
+        tmp_info_json=$(mktemp)
+        jq --indent 4 --arg icon "${icon_url}" '.icon = $icon' "${info_json}" > "${tmp_info_json}" && mv "${tmp_info_json}" "${info_json}"
+    else
+        echo "SKIP - could not obtain icon for '${plugin_id}', leaving icon URL unchanged"
+    fi
+fi
+
 # Read plugin version
 plugin_version=$(cat "${repo_root_path}/source/${plugin_id}/info.json" | jq -rc '.version')
 [[ ${plugin_version} == "null" ]] && echo "Failed to fetch the plugin's version from the info.json file. Exit!" && exit 1;

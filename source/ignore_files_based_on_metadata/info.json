@@ -4,7 +4,7 @@
         2
     ],
     "description": "Ignore files containing specific metadata.",
-    "icon": "https://raw.githubusercontent.com/Unmanic/plugin.limit_library_search_by_file_extension/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/ignore_files_based_on_metadata/icon.png",
     "id": "ignore_files_based_on_metadata",
     "name": "Ignore Files Based on Metadata",
     "platform": [

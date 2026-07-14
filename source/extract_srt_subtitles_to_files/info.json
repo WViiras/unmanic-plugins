@@ -5,7 +5,7 @@
         2
     ],
     "description": "Extract text based subtitle streams to *.srt files.",
-    "icon": "https://raw.githubusercontent.com/Josh5/unmanic.plugin.extract_srt_subtitles_to_files/master/icon.png",
+    "icon": "https://raw.githubusercontent.com/Unmanic/unmanic-plugins/official/source/extract_srt_subtitles_to_files/icon.png",
     "id": "extract_srt_subtitles_to_files",
     "name": "Extract text subtitle streams to SRT files",
     "platform": [
